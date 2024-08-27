@@ -8,3 +8,4 @@ Network-office-BE
 
 - [어떤 로그인 구현 방식을 선택해야 할까?](https://velog.io/@hyeok_1212/%EC%96%B4%EB%96%A4-%EB%A1%9C%EA%B7%B8%EC%9D%B8-%EB%B0%A9%EC%8B%9D%EC%9D%84-%EC%84%A0%ED%83%9D%ED%95%B4%EC%95%BC-%ED%95%A0%EA%B9%8C) - [방예혁](https://github.com/YehyeokBang)
 - [Spring Security를 사용할 것인가?](https://blog.naver.com/sss4920/223560182445) - [김수현](https://github.com/sss4920)
+- [DBMS 선정 과정 및 기준](https://github.com/djdongjae/TIL/blob/main/db/db_choose.md) - [오동재](https://github.com/djdongjae)
