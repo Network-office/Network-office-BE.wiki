@@ -13,4 +13,5 @@ Network-office-BE
 - [어디에 세션을 보관할까?](https://velog.io/@hyeok_1212/%EC%96%B4%EB%94%94%EC%97%90-%EC%84%B8%EC%85%98%EC%9D%84-%EB%B3%B4%EA%B4%80%ED%95%A0%EA%B9%8C) - [방예혁](https://github.com/YehyeokBang)
 - [개발 환경 자동 배포 파이프라인 구축](https://velog.io/@hyeok_1212/%EB%B0%B0%ED%8F%AC-%EC%9E%90%EB%8F%99%ED%99%94%EA%B0%80-%ED%95%84%EC%9A%94%ED%95%B4%EC%9A%94#tr%C3%A6fik) - [방예혁](https://github.com/YehyeokBang)
 - [Spring Security를 사용할 것인가?](https://blog.naver.com/sss4920/223560182445) - [김수현](https://github.com/sss4920)
+- [모임 부분 엔티티 설계와 객체지향에 대하여](https://blog.naver.com/sss4920/223599646938) - [김수현](https://github.com/sss4920)
 - [DBMS 선정 과정 및 기준](https://github.com/djdongjae/TIL/blob/main/db/db_choose.md) - [오동재](https://github.com/djdongjae)
